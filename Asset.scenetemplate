@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 13966, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: Asset
+  m_EditorClassIdentifier: 
+  templateScene: {fileID: 102900000, guid: badd6a9fc162f2443ba12e94004d2ac7, type: 3}
+  templateName: 
+  description: 
+  preview: {fileID: 0}
+  dependencies:
+  - dependency: {fileID: 1286593676151101280, guid: 65bcf7e0c9187bb4ba81cf7b10dc8514, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 6868069881088831374, guid: 7da882aef72a6094b85b5f9904fab6da, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2800000, guid: cbc6fda72c8128a4c92ffb1f84b9ce85, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 719991949099999837, guid: 2b59f9076d0f94e4ab7a6a06a8dd788d, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 6940895886771704195, guid: 6118d8f1643c10d4093d1dbbed3939fe, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 5982862193791406040, guid: bb91027fb9b13e348b48ed90b4dc93d1, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 1934511892446851837, guid: a896a4a60414a7f44a1db29873c1ef73, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 578766806111463710, guid: 4e30e7db906d68e4aa074fe77d598825, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 3747902752982498183, guid: b6cb9caf504d03a489fc69be6f6b71d9, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 7761743822712127788, guid: 616cb3b32c6d2404e87a96849a44aae0, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 8980411334270624269, guid: 8d69d0d2349ee1e4c976e251a287560f, type: 3}
+    instantiationMode: 0
+  - dependency: {fileID: 2014086951478806871, guid: 1972e45928c130344a503aeb54e0c116, type: 3}
+    instantiationMode: 0
+  templatePipeline: {fileID: 0}
+  badge: {fileID: 0}
+  addToDefaults: 0
